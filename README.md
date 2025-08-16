@@ -11,7 +11,6 @@
       <li>Agentic AI</li>
     </ul>
   </div>
-  <img src="./icefrog.jpeg" alt="Mayur Hampiholi" width="200" style="border-radius: 50%; border: 3px solid #00d4ff; box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);">
 </div>
 
 
