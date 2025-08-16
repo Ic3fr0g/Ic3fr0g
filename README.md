@@ -6,7 +6,7 @@
         <p> I'm a full stack Data Scientist and Machine Learning Engineer based out of Bengaluru, India. Lately, I've been working on:</p>
     <ul>
       <li>Forecasting</li>
-      <li>Multi-armed bandits</li>
+      <li>Multi-armed bandits and off-policy evaluation</li>
       <li>Causal ML</li>
       <li>Agentic AI</li>
     </ul>
